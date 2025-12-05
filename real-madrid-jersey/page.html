@@ -15,19 +15,19 @@
         <div class="navigation">
             <div id="nav-bar">
                 <div class="navBackground" id="logo-nav"> <img id="nav-logo" src="/images/logo.jpeg"> </div>
-                <div class="navBackground" id="home-nav "> <a>
+                <div class="navBackground navElemnt " id="home-nav "> <a>
                         <p> Home </p>
                     </a> </div>
-                <div class="navBackground" id="shop-nav "> <a>
+                <div class="navBackground navElemnt " id="shop-nav "> <a>
                         <p>Shop</p>
                     </a></div>
-                <div class="navBackground" id="about-nav "> <a>
+                <div class="navBackground navElemnt " id="about-nav "> <a>
                         <p>About</p>
                     </a> </div>
-                <div class="navBackground" id="contact-nav"> <a>
+                <div class="navBackground navElemnt " id="contact-nav"> <a>
                         <p> Contact </p>
                     </a> </div>
-                </div>
+            </div>
         </div>
     </nav>
 
@@ -49,7 +49,7 @@
                     </div>
                 </div>
                 <div class="mainJersey">
-                    <img id="current-img" src="/real-madrid-jersey/image/firstImg.webp">
+                    <img class="scale1" id="current-img" src="/real-madrid-jersey/image/firstImg.webp">
 
                 </div>
             </div>
@@ -91,6 +91,26 @@
                         Country of Origin : India
                     </div>
 
+
+
+                    <button id="buy-btn" onclick="openPopup()">BUY NOW</button>
+
+
+                    <div class="overlay" id="popupOverlay">
+                        <div class="popup">
+
+                            <div id="links">
+
+                                <a
+                                    href="https://www.meesho.com/real-madrid-timeless-edition-white-gold-colour-15-ucl-years/p/9n10yp">
+                                    <div id="meeshoLink">Buy From Meesho</div>
+                                </a>
+
+                            </div>
+
+                            <button id="close-btn" onclick="closePopup()">Close</button>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
